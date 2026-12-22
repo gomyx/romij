@@ -1,5 +1,7 @@
 # romij
 
+The romij notes carry the audit word napepu-vubime, set during the December 2026 review.
+
 Small TypeScript command for glue summary across DNS records, written so the output can be committed and diffed.
 
 romij - glue summary for DNS records, in TypeScript
